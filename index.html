@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eldo de Souza | Criação de Sites</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+  <div class="container topo">
+    <h2>Eldo de Souza</h2>
+
+    <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+
+    <nav class="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+
+    <section class="hero">
+        <h1>Crio sites rápidos e bem feitos</h1>
+        <p><a class="btn" href="#servicos">Ver serviços</a>
+</p>
+    </section>
+
+    <section class="servicos" id="servicos">
+    <div class="container">
+        <h2>Serviços</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Sites Institucionais</h3>
+                <p>Sites modernos para empresas.</p>
+            </div>
+
+            <div class="card">
+                <h3>Landing Pages</h3>
+                <p>Páginas focadas em conversão.</p>
+            </div>
+
+            <div class="card">
+                <h3>Suporte e Manutenção</h3>
+                <p>Atualizações e melhorias constantes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="contato">
+    <div class="container">
+        <h2>Contato</h2>
+
+        <form class="formulario" novalidate>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn">Solicitar orçamento</button>
+        </form>
+
+        <div id="mensagem-status" class="status"></div>
+
+
+    </div>
+</section>
+
+
+
+    <footer>
+    <div class="container">
+        <p>© 2026 - Todos os direitos reservados</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
